@@ -40,7 +40,7 @@ export function SupportPage() {
 
   return (
     <div className="grid gap-4 xl:grid-cols-[1.2fr,1fr]">
-      <Card title="Submit a Support Request" subtitle="Reach the Sharpmind ERP support team.">
+      <Card title="Submit a Support Request" subtitle="Reach the Zaarix Edge support team.">
         <form onSubmit={submit} className="space-y-3">
           <Input
             label="Subject"
@@ -74,3 +74,4 @@ export function SupportPage() {
     </div>
   )
 }
+

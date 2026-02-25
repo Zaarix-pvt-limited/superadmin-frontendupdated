@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || 'https://api.sharpmind.local/api/admin',
+  baseURL: import.meta.env.VITE_API_BASE_URL || 'https://api.zaarixedge.local/api/admin',
   timeout: 15000,
 })
 
@@ -25,3 +25,4 @@ api.interceptors.response.use(
 )
 
 export default api
+

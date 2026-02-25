@@ -29,7 +29,7 @@ function App() {
     <div className="admin-shell">
       <aside className="sidebar">
         <div className="brand">
-          <p className="brand-tag">SharpMind ERP</p>
+          <p className="brand-tag">Zaarix Edge</p>
           <h1>Super Admin</h1>
         </div>
         <nav>
@@ -117,3 +117,4 @@ function App() {
 }
 
 export default App
+

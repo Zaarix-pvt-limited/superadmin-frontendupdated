@@ -251,9 +251,9 @@ export const defaultSettings = {
     stripeKey: 'pk_live_xxxxxxxxxx',
   },
   smtp: {
-    host: 'smtp.sharpmind.com',
+    host: 'smtp.zaarixedge.com',
     port: '587',
-    user: 'noreply@sharpmind.com',
+    user: 'noreply@zaarixedge.com',
     pass: '',
   },
   sms: {
@@ -261,8 +261,9 @@ export const defaultSettings = {
     apiKey: 'sms_live_xxxxxxxxxx',
   },
   branding: {
-    appName: 'SharpMind ERP',
+    appName: 'Zaarix Edge',
     primaryColor: '#0f172a',
-    supportEmail: 'support@sharpmind.com',
+    supportEmail: 'support@zaarixedge.com',
   },
 }
+

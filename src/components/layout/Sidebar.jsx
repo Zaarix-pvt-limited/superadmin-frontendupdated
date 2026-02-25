@@ -74,7 +74,7 @@ export function Sidebar({ collapsed, onToggle, mobile = false }) {
       <div className="flex h-full flex-col">
         <div className="flex items-center justify-between border-b border-slate-200 px-4 py-4 dark:border-slate-800">
           <div className={`${collapsed ? 'hidden' : 'block'}`}>
-            <p className="text-xs font-semibold uppercase tracking-widest text-blue-600">SharpMind</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-blue-600">Zaarix Edge</p>
             <h1 className="text-lg font-bold text-slate-900 dark:text-slate-100">Super Admin</h1>
           </div>
           <button
@@ -111,3 +111,5 @@ export function Sidebar({ collapsed, onToggle, mobile = false }) {
     </aside>
   )
 }
+
+
